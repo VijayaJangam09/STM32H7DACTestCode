@@ -1,0 +1,5 @@
+../Core/Src/stm32h7xx_hal_msp.c:62:6:HAL_MspInit	1
+../Core/Src/stm32h7xx_hal_msp.c:84:6:HAL_DAC_MspInit	2
+../Core/Src/stm32h7xx_hal_msp.c:118:6:HAL_DAC_MspDeInit	2
+../Core/Src/stm32h7xx_hal_msp.c:146:6:HAL_TIM_Base_MspInit	2
+../Core/Src/stm32h7xx_hal_msp.c:169:6:HAL_TIM_Base_MspDeInit	2
